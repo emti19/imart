@@ -10,7 +10,7 @@ export default function CategoryFilter() {
 
   return (
     <div className="bg-white p-6 rounded-lg shadow-sm border border-gray-200">
-      <h3 className="text-lg font-semibold text-gray-900 mb-4">Categories</h3>
+      <h3 className="text-lg font-semibold text-gray-900 mb-4">Categoriess</h3>
       <div className="space-y-2">
         <Link
           href="/"

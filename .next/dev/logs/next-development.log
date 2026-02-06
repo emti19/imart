@@ -1,0 +1,447 @@
+[00:00:06.197] Server  LOG     ✓ Ready in 5.7s
+[00:00:23.851] Server  LOG     ○ Compiling / ...
+[00:00:27.708] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:28.041] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head headCacheNode={{rsc:<Fragment>, ...}}>
+                    <__next_viewport_boundary__>
+                    <MetadataWrapper>
+                      <div
+                        hidden={true}
+-                       bis_skin_checked="1"
+                      >
+                    ...
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="inter_2fe1...">
+                          <body className="font-sans" suppressHydrationWarning={true}>
+                            <div
+                              className="min-h-screen bg-gray-50"
+-                             bis_skin_checked="1"
+                            >
+                              <Navbar>
+                                <nav className="bg-white s...">
+                                  <div
+                                    className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+-                                   bis_skin_checked="1"
+                                  >
+                                    <div
+                                      className="flex justify-between items-center h-16"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <LinkComponent>
+                                        <LinkComponent href="/" className="flex items...">
+                                          <a className="flex items..." ref={function} onClick={function onClick} ...>
+                                            <div
+                                              className="text-2xl font-bold text-blue-600"
+-                                             bis_skin_checked="1"
+                                            >
++                                             StoreShop
+                                      <div
+                                        className="hidden md:block"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <div
+                                          className="ml-10 flex items-baseline space-x-4"
+-                                         bis_skin_checked="1"
+                                        >
+                                      <div
+                                        className="md:hidden"
+-                                       bis_skin_checked="1"
+                                      >
+                                    <div
+                                      className="md:hidden"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="px-2 pt-2 pb-3 space-y-1"
+-                                       bis_skin_checked="1"
+                                      >
+                              ...
+                                <SegmentViewNode type="page" pagePath="page.tsx">
+                                  <SegmentTrieNode>
+                                  <HomePage>
+                                    <div
+                                      className="lg:grid lg:grid-cols-4 lg:gap-8"
+-                                     bis_skin_checked="1"
+                                    >
+                                      <div
+                                        className="hidden lg:block"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <CategoryFilter>
+                                          <div
+                                            className="bg-white p-6 rounded-lg shadow-sm border border-gray-200"
+-                                           bis_skin_checked="1"
+                                          >
+                                            <h3>
+                                            <div
+                                              className="space-y-2"
+-                                             bis_skin_checked="1"
+                                            >
+                                      <div
+                                        className="lg:col-span-3"
+-                                       bis_skin_checked="1"
+                                      >
+                                        <div
+                                          className="lg:hidden mb-6"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <CategoryFilter>
+                                            <div
+                                              className="bg-white p-6 rounded-lg shadow-sm border border-gray-200"
+-                                             bis_skin_checked="1"
+                                            >
+                                              <h3>
+                                              <div
+                                                className="space-y-2"
+-                                               bis_skin_checked="1"
+                                              >
+                                        <div
+                                          className="mb-8"
+-                                         bis_skin_checked="1"
+                                        >
+                                        <div
+                                          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+-                                         bis_skin_checked="1"
+                                        >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/1">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/2">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/3">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/4">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <img>
+                                                      <div
+                                                        className="absolute inset-0 bg-black bg-opacity-50 flex items-..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/5">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/6">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/7">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/8">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/9">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/10">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/11">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/12">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/13">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <img>
+                                                      <div
+                                                        className="absolute inset-0 bg-black bg-opacity-50 flex items-..."
+-                                                       bis_skin_checked="1"
+                                                      >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                          <ProductCard>
+                                            <div
+                                              className="group bg-white rounded-lg shadow-sm border border-gray-200 ov..."
+-                                             bis_skin_checked="1"
+                                            >
+                                              <LinkComponent>
+                                                <LinkComponent href="/product/14">
+                                                  <a ref={function} onClick={function onClick} ...>
+                                                    <div
+                                                      className="aspect-[4/3] relative overflow-hidden"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                    <div
+                                                      className="p-4"
+-                                                     bis_skin_checked="1"
+                                                    >
+                                                      <h3>
+                                                      <div
+                                                        className="flex justify-between items-center"
+-                                                       bis_skin_checked="1"
+                                                      >
+                                ...
+                              <footer className="bg-white b...">
+                                <div
+                                  className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8"
+-                                 bis_skin_checked="1"
+                                >
+                                  <div
+                                    className="text-center text-gray-600"
+-                                   bis_skin_checked="1"
+                                  >
+                  ...
+
